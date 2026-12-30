@@ -1,0 +1,118 @@
+PLIANT CLI - BINARY LICENCE
+
+Version 1.0, 15 December 2026
+
+1. Who this is from
+This licence is granted by Pliant GmbH, Prenzlauer Allee 242-247, 10405
+Berlin ("Pliant"). By downloading, installing, authorising or using the
+Pliant CLI (the "Software"), you agree to these terms. If you are
+accepting for a company, you confirm that you are authorised to bind it.
+If you do not agree, do not use the Software.
+
+2. What you get
+Pliant gives you a free, non-exclusive, non-transferable, revocable
+licence to install and use the Software in binary form, on your own
+devices, for your internal business purposes, to access Pliant services.
+
+3. What you may not do
+You may not, except as mandatory law allows:
+a) copy or redistribute the Software, or host it for others to download,
+   except that you may distribute unmodified copies, including the LICENCE
+   and THIRD_PARTY_NOTICES files, to your own employees and contractors
+   for use under this licence, for example through device management or
+   an internal software repository;
+b) sell, rent, lease or sublicense it;
+c) modify it or create derivative works from it;
+d) reverse engineer, decompile or disassemble it, or try to get at its
+   source code;
+e) remove or change any notices in it;
+f) use it to attack, overload or probe Pliant's systems, or to get around
+   access controls or permissions.
+Nothing in this licence limits rights you have by law that cannot be
+excluded by contract.
+
+4. Using it with Pliant services
+The Software only works with a Pliant account. Your use of Pliant services
+through the Software is governed by your agreement with the Pliant company
+that provides the platform to you (the "Platform Terms", defined in clause
+13). On matters concerning the use of Pliant services, the Platform Terms
+prevail over this licence. This licence alone governs the Software itself:
+the licence grant, restrictions, ownership, third-party components,
+updates and the blocking of versions. You may use the Software only with
+the credentials of an identified user of your company. You are responsible
+for everything done with those credentials through the Software, including
+commands run by scripts or AI agents acting for you, and for the data you
+pass to any AI assistant or other third-party tool you use with it. You
+must not create or share credentials for an agent or other non-personal
+account.
+
+5. Business use and compliance
+The Software is for business customers and is not offered to consumers.
+You confirm that neither you nor any user of the Software is the target of
+EU or UN sanctions or other sanctions applicable to you or to Pliant, and
+you will not use the Software, or make it available, in breach of
+applicable sanctions or export control laws. Pliant may block access to
+Pliant services through the Software if it has reasonable grounds to
+believe that this clause has been breached.
+
+6. Ownership and trademarks
+Pliant and its licensors own the Software. You get only the rights in this
+licence. This licence gives you no right to use the Pliant name, logo or
+other trademarks.
+
+7. Third-party components
+The Software contains third-party components under their own licences.
+These are listed in the THIRD_PARTY_NOTICES file included with every
+download. Those licences apply to the relevant components.
+
+8. Local data
+The Software may store authentication tokens and a local journal on your
+device. You are responsible for securing your device, protecting stored
+tokens, and deleting local data when no longer needed (including when this
+licence ends).
+
+9. No warranty
+Subject to clause 10, the Software is provided "as is" and "as available".
+To the extent the law allows, Pliant gives no warranty of any kind,
+including for fitness for a particular purpose, availability or freedom
+from errors.
+
+10. Liability
+Pliant is liable without limit for intent and gross negligence, for injury
+to life, body or health, and in any other case where liability cannot be
+excluded or limited under mandatory law. For slight negligence, Pliant is
+liable only for breach of an essential contractual obligation, and only
+for damage that was foreseeable and typical for this type of contract.
+Otherwise Pliant is not liable.
+
+11. Ending this licence
+This licence ends automatically if you breach it. Pliant may also end it
+or stop distributing a version at any time, for example for security
+reasons. Pliant may require you to update the Software and may block
+outdated, unsupported or vulnerable versions from connecting to Pliant
+services, with advance notice where practicable. If this licence ends,
+stop using the Software, delete your copies and delete the local data it
+stored. Sections 3, 6, 8, 9, 10 and 13 continue after it ends.
+
+12. Security
+Report security problems to security@getpliant.com. Do not test against Pliant
+systems.
+
+13. Law and courts
+This licence supplements the Platform Terms, being as applicable, the
+General Terms and Conditions of Pliant GmbH for the use of the Pliant
+platform (for the EU and UK setup) or the Platform Agreement - Pliant
+Payment Inc. Terms and Conditions (for the US setup) (together the
+"Platform Terms"). If this licence conflicts with the Platform Terms on
+the use of Pliant services, the Platform Terms prevail, as stated in
+clause 4. Governing law and jurisdiction are determined by the applicable
+Platform Terms. If the Platform Terms do not determine them, this licence
+is governed by the law of the Federal Republic of Germany, excluding its
+conflict-of-law rules, and the courts of Berlin have jurisdiction, in each
+case subject to mandatory law.
+
+14. Changes
+Pliant may update this licence for new versions of the Software. The
+licence in the download you use applies to that version.
+
+(c) 2026 Pliant GmbH. All rights reserved.
